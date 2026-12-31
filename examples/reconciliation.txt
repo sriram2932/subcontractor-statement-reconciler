@@ -1,0 +1,70 @@
+Subcontractor statement reconciliation
+========================================
+
+Total claimed on statement: SGD 619,300.00
+Total certified in our records: SGD 418,325.00
+Difference (claimed less certified): SGD 200,975.00
+Agreed value: SGD 207,300.00
+Value in dispute: SGD 220,175.00
+Payments made to date: SGD 270,000.00
+Certified and not yet paid: SGD 148,325.00
+
+Lines: agreed 3; certified, not claimed 2; claimed, not certified 1; duplicate in statement 1; overclaimed 4; possible match, different ref 1; underclaimed 1
+
+Differences to sort out, biggest first
+----------------------------------------
+
+S-008  Claimed, not certified
+  Formwork to second floor slab and beams
+  claimed SGD 198,000.00   certified -   difference -
+  note: claimed but not certified; it may not be measured yet, or it sits in the next certificate
+
+S-010  Certified, not claimed
+  Approved variation VO-12 extra kickers to slab edge
+  claimed -   certified SGD 9,500.00   difference -
+  note: certified but not claimed; the subcontractor may have left an approved variation off the statement
+
+S-004  Overclaimed
+  Plywood and timber materials on site
+  claimed SGD 32,750.00   certified SGD 26,200.00   difference SGD 6,550.00
+  note: materials on site are often certified at a percentage of invoice value; check the percentage used
+
+S-003  Overclaimed
+  Additional formwork to transfer beam
+  claimed SGD 18,400.00   certified SGD 16,250.00   difference SGD 2,150.00
+  note: variation claimed above the certified figure; check the approved amount and whether part is still unapproved
+
+S-009  Certified, not claimed
+  Backcharge for damaged props
+  claimed -   certified -SGD 1,850.00   difference -
+  note: deduction in our records that the statement does not show; the subcontractor may not have seen the backup yet
+
+S-007  Overclaimed
+  Retention held to date
+  claimed -SGD 21,300.00   certified -SGD 22,875.00   difference SGD 1,575.00
+
+S-006  Overclaimed
+  Contra charge for crane hire
+  claimed -SGD 4,200.00   certified -SGD 4,650.00   difference SGD 450.00
+  note: contra deducted in our records is larger than the statement allows; send the subcontractor the contra backup
+
+S-001  Underclaimed
+  Formwork to ground floor columns and walls
+  claimed SGD 184,900.00   certified SGD 185,000.00   difference -SGD 100.00
+
+INV-114  Possible match, different ref
+  Supply of formwork ties and spacers
+  claimed SGD 3,450.00   certified SGD 3,450.00   difference SGD 0.00
+  note: descriptions match closely (100% of words shared) but the references differ: statement INV-114, records S-011; confirm it is the same line before treating it as reconciled
+
+S-005  Duplicate in statement
+  Daywork for weekend pour support
+  claimed SGD 6,800.00   certified -   difference -
+  note: reference S-005 appears more than once in the statement; this copy (row 12) is left out of the totals
+
+Agreed lines
+----------------------------------------
+S-002  Formwork to first floor slab and beams  SGD 210,500.00
+S-005  Daywork for weekend pour support  SGD 6,800.00
+  note: amounts agree but category differs: statement says daywork, records say work
+S-012  Advance recovery to date  -SGD 10,000.00

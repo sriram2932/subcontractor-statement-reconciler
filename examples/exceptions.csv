@@ -1,0 +1,11 @@
+ref,description,status,claimed,certified,difference,notes
+S-008,Formwork to second floor slab and beams,claimed_not_certified,198000.00,,,"claimed but not certified; it may not be measured yet, or it sits in the next certificate"
+S-010,Approved variation VO-12 extra kickers to slab edge,certified_not_claimed,,9500.00,,certified but not claimed; the subcontractor may have left an approved variation off the statement
+S-004,Plywood and timber materials on site,overclaimed,32750.00,26200.00,6550.00,materials on site are often certified at a percentage of invoice value; check the percentage used
+S-003,Additional formwork to transfer beam,overclaimed,18400.00,16250.00,2150.00,variation claimed above the certified figure; check the approved amount and whether part is still unapproved
+S-009,Backcharge for damaged props,certified_not_claimed,,-1850.00,,deduction in our records that the statement does not show; the subcontractor may not have seen the backup yet
+S-007,Retention held to date,overclaimed,-21300.00,-22875.00,1575.00,
+S-006,Contra charge for crane hire,overclaimed,-4200.00,-4650.00,450.00,contra deducted in our records is larger than the statement allows; send the subcontractor the contra backup
+S-001,Formwork to ground floor columns and walls,underclaimed,184900.00,185000.00,-100.00,
+INV-114,Supply of formwork ties and spacers,possible_match_different_ref,3450.00,3450.00,0.00,"descriptions match closely (100% of words shared) but the references differ: statement INV-114, records S-011; confirm it is the same line before treating it as reconciled"
+S-005,Daywork for weekend pour support,duplicate_in_statement,6800.00,,,reference S-005 appears more than once in the statement; this copy (row 12) is left out of the totals

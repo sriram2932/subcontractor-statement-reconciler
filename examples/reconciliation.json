@@ -1,0 +1,184 @@
+{
+  "total_claimed": "619300.00",
+  "total_certified": "418325.00",
+  "difference": "200975.00",
+  "agreed_value": "207300.00",
+  "disputed_value": "220175.00",
+  "payments_total": "270000.00",
+  "outstanding_certified": "148325.00",
+  "tolerance": "0.01",
+  "clean": false,
+  "counts_by_status": {
+    "claimed_not_certified": 1,
+    "certified_not_claimed": 2,
+    "overclaimed": 4,
+    "underclaimed": 1,
+    "possible_match_different_ref": 1,
+    "duplicate_in_statement": 1,
+    "agreed": 3
+  },
+  "warnings": [],
+  "findings": [
+    {
+      "ref": "S-008",
+      "description": "Formwork to second floor slab and beams",
+      "status": "claimed_not_certified",
+      "claimed": "198000.00",
+      "certified": null,
+      "difference": null,
+      "category_claimed": "work",
+      "category_certified": null,
+      "hints": [
+        "claimed but not certified; it may not be measured yet, or it sits in the next certificate"
+      ]
+    },
+    {
+      "ref": "S-010",
+      "description": "Approved variation VO-12 extra kickers to slab edge",
+      "status": "certified_not_claimed",
+      "claimed": null,
+      "certified": "9500.00",
+      "difference": null,
+      "category_claimed": null,
+      "category_certified": "variation",
+      "hints": [
+        "certified but not claimed; the subcontractor may have left an approved variation off the statement"
+      ]
+    },
+    {
+      "ref": "S-004",
+      "description": "Plywood and timber materials on site",
+      "status": "overclaimed",
+      "claimed": "32750.00",
+      "certified": "26200.00",
+      "difference": "6550.00",
+      "category_claimed": "materials",
+      "category_certified": "materials",
+      "hints": [
+        "materials on site are often certified at a percentage of invoice value; check the percentage used"
+      ]
+    },
+    {
+      "ref": "S-003",
+      "description": "Additional formwork to transfer beam",
+      "status": "overclaimed",
+      "claimed": "18400.00",
+      "certified": "16250.00",
+      "difference": "2150.00",
+      "category_claimed": "variation",
+      "category_certified": "variation",
+      "hints": [
+        "variation claimed above the certified figure; check the approved amount and whether part is still unapproved"
+      ]
+    },
+    {
+      "ref": "S-009",
+      "description": "Backcharge for damaged props",
+      "status": "certified_not_claimed",
+      "claimed": null,
+      "certified": "-1850.00",
+      "difference": null,
+      "category_claimed": null,
+      "category_certified": "contra",
+      "hints": [
+        "deduction in our records that the statement does not show; the subcontractor may not have seen the backup yet"
+      ]
+    },
+    {
+      "ref": "S-007",
+      "description": "Retention held to date",
+      "status": "overclaimed",
+      "claimed": "-21300.00",
+      "certified": "-22875.00",
+      "difference": "1575.00",
+      "category_claimed": "retention",
+      "category_certified": "retention",
+      "hints": []
+    },
+    {
+      "ref": "S-006",
+      "description": "Contra charge for crane hire",
+      "status": "overclaimed",
+      "claimed": "-4200.00",
+      "certified": "-4650.00",
+      "difference": "450.00",
+      "category_claimed": "contra",
+      "category_certified": "contra",
+      "hints": [
+        "contra deducted in our records is larger than the statement allows; send the subcontractor the contra backup"
+      ]
+    },
+    {
+      "ref": "S-001",
+      "description": "Formwork to ground floor columns and walls",
+      "status": "underclaimed",
+      "claimed": "184900.00",
+      "certified": "185000.00",
+      "difference": "-100.00",
+      "category_claimed": "work",
+      "category_certified": "work",
+      "hints": []
+    },
+    {
+      "ref": "INV-114",
+      "description": "Supply of formwork ties and spacers",
+      "status": "possible_match_different_ref",
+      "claimed": "3450.00",
+      "certified": "3450.00",
+      "difference": "0.00",
+      "category_claimed": "materials",
+      "category_certified": "materials",
+      "hints": [
+        "descriptions match closely (100% of words shared) but the references differ: statement INV-114, records S-011; confirm it is the same line before treating it as reconciled"
+      ]
+    },
+    {
+      "ref": "S-005",
+      "description": "Daywork for weekend pour support",
+      "status": "duplicate_in_statement",
+      "claimed": "6800.00",
+      "certified": null,
+      "difference": null,
+      "category_claimed": null,
+      "category_certified": null,
+      "hints": [
+        "reference S-005 appears more than once in the statement; this copy (row 12) is left out of the totals"
+      ]
+    },
+    {
+      "ref": "S-002",
+      "description": "Formwork to first floor slab and beams",
+      "status": "agreed",
+      "claimed": "210500.00",
+      "certified": "210500.00",
+      "difference": "0.00",
+      "category_claimed": "work",
+      "category_certified": "work",
+      "hints": []
+    },
+    {
+      "ref": "S-005",
+      "description": "Daywork for weekend pour support",
+      "status": "agreed",
+      "claimed": "6800.00",
+      "certified": "6800.00",
+      "difference": "0.00",
+      "category_claimed": "daywork",
+      "category_certified": "work",
+      "hints": [
+        "amounts agree but category differs: statement says daywork, records say work"
+      ]
+    },
+    {
+      "ref": "S-012",
+      "description": "Advance recovery to date",
+      "status": "agreed",
+      "claimed": "-10000.00",
+      "certified": "-10000.00",
+      "difference": "0.00",
+      "category_claimed": "advance",
+      "category_certified": "advance",
+      "hints": []
+    }
+  ]
+}
