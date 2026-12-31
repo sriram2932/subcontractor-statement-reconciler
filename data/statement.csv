@@ -1,0 +1,12 @@
+ref,description,category,amount_claimed,date
+S-001,Formwork to ground floor columns and walls,work,184900.00,2027-03-31
+S-002,Formwork to first floor slab and beams,work,210500.00,2027-03-31
+S-003,Additional formwork to transfer beam,variation,18400.00,2027-03-31
+S-004,Plywood and timber materials on site,materials,32750.00,2027-03-31
+S-005,Daywork for weekend pour support,daywork,6800.00,2027-03-31
+S-006,Contra charge for crane hire,contra,-4200.00,2027-03-31
+S-007,Retention held to date,retention,-21300.00,2027-03-31
+S-008,Formwork to second floor slab and beams,work,198000.00,2027-03-31
+INV-114,Supply of formwork ties and spacers,materials,3450.00,2027-03-31
+S-012,Advance recovery to date,advance,-10000.00,2027-03-31
+S-005,Daywork for weekend pour support,daywork,6800.00,2027-03-31

@@ -1,0 +1,12 @@
+ref,description,category,amount_certified,date
+S-001,Formwork to ground floor columns and walls,work,185000.00,2027-03-28
+S-002,Formwork to first floor slab and beams,work,210500.00,2027-03-28
+S-003,Additional formwork to transfer beam,variation,16250.00,2027-03-28
+S-004,Plywood and timber materials on site,materials,26200.00,2027-03-28
+S-005,Weekend pour support,work,6800.00,2027-03-28
+S-006,Contra charge for crane hire,contra,-4650.00,2027-03-28
+S-007,Retention held to date,retention,-22875.00,2027-03-28
+S-009,Backcharge for damaged props,contra,-1850.00,2027-03-28
+S-010,Approved variation VO-12 extra kickers to slab edge,variation,9500.00,2027-03-28
+S-011,Supply of formwork ties and spacers,materials,3450.00,2027-03-28
+S-012,Advance recovery to date,advance,-10000.00,2027-03-28
